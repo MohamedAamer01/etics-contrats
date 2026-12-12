@@ -1,0 +1,11 @@
+anthropic>=0.40
+pypdf>=4.0
+cryptography>=3.1                 # PDF chiffrés (AES)
+python-docx>=1.1
+python-dotenv>=1.0
+pytest>=8.0
+streamlit>=1.50                   # interface web (app.py)
+fpdf2>=2.7                        # rapport PDF
+# Optionnels pour la suite :
+# langchain, langchain-anthropic   (agents / chaînes)
+# sentence-transformers            (embeddings pour le RAG)

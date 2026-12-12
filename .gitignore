@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+data/*.csv
+.pytest_cache/
+*.egg-info/
+# Liens créés par Streamlit vers .venv (cassés une fois clonés)
+.agents/
+.claude/skills/
